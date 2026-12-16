@@ -428,16 +428,21 @@ ninja.data = [{
           description: "A Python tool that uses K-Means clustering to extract dominant colours from an image and outputs hex codes with accessibility recommendations.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/colour_palette/";
-            },},{id: "projects-predicting-customer-satisfaction-olist",
-          title: 'Predicting Customer Satisfaction (Olist)',
-          description: "Application of varied machine learning techniques to data from the e-commerce platform, Olist, to predict customer satisfaction from different features.",
+            },},{id: "projects-profit-vs-satisfaction-in-e-commerce",
+          title: 'Profit vs. Satisfaction in E-Commerce',
+          description: "MS Data Science capstone — what drives order profit and customer reviews across two online retailers",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/olistcapstone/";
-            },},{id: "projects-predicting-key-profit-drivers-from-us-e-commerce-records",
-          title: 'Predicting Key Profit Drivers from US E-Commerce Records',
-          description: "Application of varied machine learning techniques to a US E-Commerce dataset from 2020 to identify key profit drivers as part of my Master&#39;s capstone project at Boston University.",
+              window.location.href = "/projects/ecommerce_capstone/";
+            },},{id: "projects-news-topic-classification-with-bert",
+          title: 'News Topic Classification with BERT',
+          description: "Classifying 200,000 HuffPost articles into 32 topics with CNNs and fine-tuned BERT",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/usecommerce/";
+              window.location.href = "/projects/huffpost_news_classification/";
+            },},{id: "projects-movie-recommendations-with-neural-networks-and-bandits",
+          title: 'Movie Recommendations with Neural Networks and Bandits',
+          description: "Building and evaluating a streaming-style recommender on MovieLens 1M with Keras and multi-armed bandits",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/movielens_recommender/";
             },},{id: "projects-automated-property-valuation",
           title: 'Automated Property Valuation',
           description: "Supervised ML model to predict residential assessed property values using Zillow data",
