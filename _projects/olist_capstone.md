@@ -7,6 +7,7 @@ img: assets/img/olist_projectcard.png
 importance: 2
 category: business insights
 permalink: /projects/olistcapstone/
+published: false
 ---
 
 Built supervised and unsupervised machine learning models in Python to predict customer satisfaction on the Brazilian e-commerce marketplace, Olist, merging nine relational tables and evaluating regression, classification, and clustering approaches as part of my Master's capstone project at Boston University.
