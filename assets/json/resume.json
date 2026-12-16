@@ -1,4 +1,3 @@
-
 {
   "basics": {
     "name": "Alyssa Player",
@@ -7,7 +6,7 @@
     "email": "alyssa18player@gmail.com",
     "phone": "(857) 318-1936",
     "url": "https://alyssaplayer.github.io/",
-    "summary": "Data scientist with a diverse research background, bringing hands-on experience in high-throughput experimental data, statistical modelling, and innovation to quantitative problem-solving. Pursuing an MS in Data Science to transition into analytics- and research- driven roles in technology, media, and entertainment",
+    "summary": "Data scientist (MS Data Science, 2026) with a diverse research background in high-throughput experimental data and statistical modeling, now applying machine learning to recommender systems, NLP, and customer analytics. Seeking analytics roles in media, entertainment, and technology.",
     "location": {
       "postalCode": "CA 90042",
       "city": "Los Angeles",
@@ -42,7 +41,7 @@
         "Processed and performed QA/QC on a 20-year longitudinal dataset for government-funded reef monitoring projects, producing annual ecosystem performance reports",
         "Mentored 5-10 new students per semester in experimental design and data collection",
         "Trained on substrate population transects on SCUBA to collect field data for annual quantitative population surveys",
-        "Collaborated with the Discovery Bay Marine Lab, Jamaica as a Richter Trust Scholar on a two-week data collection trip for an ongoing reef monitoring/ coral restoration project to observe annual organismal growth and recruitment to the reefs"
+        "Collaborated with the Discovery Bay Marine Lab, Jamaica as a Richter Trust Scholar on a two-week data collection trip for an ongoing reef monitoring/coral restoration project to observe annual organismal growth and recruitment to the reefs"
       ]
     }
   ],
@@ -54,9 +53,16 @@
       "startDate": "2025-09-01",
       "endDate": "2026-12-01",
       "relevant courses": [
-        "Programming Fundamentals",
+        "Mathematical Foundations of Data Science",
+        "Programming Toolkit for Data Science",
+        "Machine Learning Fundamentals",
+        "Data Management at Scale",
+        "Responsible and Ethical Data Science & AI",
+        "Experimental Design and Causality",
+        "Advanced Machine Learning & AI",
+        "AI in the Field",
         "AI for Leaders",
-        "Math Fundamentals"
+        "Data Science Capstone"
       ]
     },
     {
@@ -82,7 +88,7 @@
       "url": "https://greenlabs.caltech.edu/",
       "startDate": "2024-07-01",
       "endDate": "Present",
-      "summary": "Assist hands-on ad outreach initiatives to educate the Caltech research community on sustainable practices and waste diversion strategies."
+      "summary": "Assist hands-on and outreach initiatives to educate the Caltech research community on sustainable practices and waste diversion strategies."
     },
     {
       "organization": "Letters to a Pre-Scientist",
@@ -101,24 +107,50 @@
       "url": "https://doi.org/10.64898/2026.10.13.758647",
       "summary": "Contributed Beacon single-cell screening assays and nanobody characterization (cloning, ELISA, protein expression) to a study identifying llama nanobodies that target conserved RBD epitopes. Lead nanobodies neutralized SARS-CoV-2 variants of concern and zoonotic sarbecoviruses, showing potential for broadly protective therapeutics."
     },
-  {
-    "name": "Artificial reef models provide refuge habitat to keystone echinoderms against climate stressors [Manuscript in preparation]",
-    "authors": "Player, A., Muñoz-Williams, C. M., Williams, J. P., & Pondella, D. J.",
-    "releaseDate": "2027",
-    "url": "https://www.oxy.edu/academics/vantuna-research-group",
-    "summary": "Lead-author study evaluating whether Palos Verdes Reef, California's first offshore in situ restoration reef, provides refuge habitat for sea stars and urchins recovering from the 2014–2016 wasting disease event, using 17 years (2008–2025) of SCUBA survey data to perform GLMMs and progressive-change BACIPS analyses in R. Preliminary results suggest giant sea stars and urchins recovered more strongly at the restoration reef and adjacent sites than at marine protected areas and reference reefs, with relief and substrate shaping density differently across eras."
-  }
+    {
+      "name": "Artificial reef models provide refuge habitat to keystone echinoderms against climate stressors [Manuscript in preparation]",
+      "authors": "Player, A., Muñoz-Williams, C. M., Williams, J. P., & Pondella, D. J.",
+      "releaseDate": "2027",
+      "url": "https://www.oxy.edu/academics/vantuna-research-group",
+      "summary": "Lead-author study evaluating whether Palos Verdes Reef, California's first offshore in situ restoration reef, provides refuge habitat for sea stars and urchins recovering from the 2014–2016 wasting disease event, using 17 years (2008–2025) of SCUBA survey data to perform GLMMs and progressive-change BACIPS analyses in R. Preliminary results suggest giant sea stars and urchins recovered more strongly at the restoration reef and adjacent sites than at marine protected areas and reference reefs, with relief and substrate shaping density differently across eras."
+    }
   ],
   "projects": [
     {
-      "name": "Predicting Customer Satisfaction (Olist)",
-      "summary": "Application of varied machine learning techniques to data from the e-commerce platform, Olist, to predict customer satisfaction from different features.",
+      "name": "Profit vs. Satisfaction in E-Commerce (Master's Capstone)",
+      "url": "https://alyssaplayer.github.io/projects/ecommerce_capstone/",
+      "summary": "Built supervised and unsupervised ML models in Python to predict order-level profit drivers for a US e-commerce retailer and customer satisfaction on the Brazilian marketplace Olist.",
       "highlights": [
-        "KNN Regression",
-        "Gradient Boosting Classification"
+        "Gradient Boosting Regression (R² 0.90)",
+        "Random Forest Classification (90% accuracy)",
+        "Clustering & PCA"
       ],
-      "startDate": "2026-05-01",
-      "endDate": "2026-08-01"
+      "startDate": "2026-01-01",
+      "endDate": "2026-11-01"
+    },
+    {
+      "name": "News Topic Classification with BERT (HuffPost)",
+      "url": "https://alyssaplayer.github.io/projects/huffpost_news_classification/",
+      "summary": "Built and compared deep learning NLP models to classify 200,000 HuffPost news articles into 32 imbalanced topics.",
+      "highlights": [
+        "Fine-tuned BERT (74% accuracy, 0.66 macro-F1)",
+        "CNNs with class weighting",
+        "TensorFlow/Keras & Hugging Face"
+      ],
+      "startDate": "2026-09-01",
+      "endDate": "2026-12-01"
+    },
+    {
+      "name": "Movie Recommendation System (MovieLens 1M)",
+      "url": "https://alyssaplayer.github.io/projects/movielens_recommender/",
+      "summary": "Built a streaming-style recommender using Keras matrix factorization, neural collaborative filtering, and multi-armed bandits, evaluated on 1M ratings with ranking metrics.",
+      "highlights": [
+        "Matrix Factorization & Neural Collaborative Filtering",
+        "Multi-Armed Bandits (ε-greedy, UCB1, Thompson Sampling)",
+        "Ranking Metrics (NDCG, Precision/Recall@10)"
+      ],
+      "startDate": "2026-10-01",
+      "endDate": "2026-12-01"
     }
   ],
   "skills": [
@@ -126,24 +158,24 @@
       "name": "ML & Statistics",
       "icon": "fa-solid fa-brain",
       "keywords": [
-              "Scikit-learn",
-              "Supervised & Unsupervised Learning Models",
-              "PCA & Dimensionality Reduction (PCR/PLSR)",
-              "Regularized Regression (Lasso, Ridge, ElasticNet)",
-              "Ensemble Methods (Random Forest, Gradient Boosting)",
-              "Classification (Logistic Regression, SVM, KNN)",
-              "Clustering (K-Means, DBSCAN, HAC)",
-              "Model Evaluation & Hyperparameter Tuning"
+        "Scikit-learn",
+        "Supervised & Unsupervised Learning Models",
+        "PCA & Dimensionality Reduction (PCR/PLSR)",
+        "Regularized Regression (Lasso, Ridge, ElasticNet)",
+        "Ensemble Methods (Random Forest, Gradient Boosting)",
+        "Classification (Logistic Regression, SVM, KNN)",
+        "Clustering (K-Means, DBSCAN, HAC)",
+        "Model Evaluation & Hyperparameter Tuning"
       ]
     },
     {
-      "name": "Data Visualisation",
+      "name": "Data Visualization",
       "icon": "fa-solid fa-chart-line",
       "keywords": [
         "Seaborn",
         "Matplotlib",
         "Tableau",
-        "Statistical Modelling",
+        "Statistical Modeling",
         "Adobe Illustrator",
         "GraphPad Prism"
       ]
@@ -154,10 +186,10 @@
       "keywords": [
         "Python",
         "R (R-Studio)",
-        "SQL", 
-        "HTML", 
-        "JavaScript", 
-        "Git/GitHub", 
+        "SQL",
+        "HTML",
+        "JavaScript",
+        "Git/GitHub",
         "VS Code"
       ]
     },
@@ -184,25 +216,25 @@
       "title": "Richter Scholar for Research Abroad",
       "date": "2024",
       "awarder": "Occidental College, Biology Department",
-      "summary": "A competitive grant funding international research projects for students to promote scholarly merit and cross-cultural engagement. '"
+      "summary": "A competitive grant funding international research projects for students to promote scholarly merit and cross-cultural engagement."
     },
     {
       "title": "Sarah H. Roberts '68 and David H. Roberts '67 Annual Research Fellow in the Natural Sciences",
       "date": "2023",
       "awarder": "Occidental College, Biology Department",
-      "summary": "Awarded annually to an Oxy Biology student whose research takes an innovative and outstanding approach"
+      "summary": "Awarded annually to an Oxy Biology student whose research takes an innovative and outstanding approach."
     },
     {
       "title": "Academic Student Project Spring",
       "date": "2023",
       "awarder": "Occidental College, Undergraduate Research Center",
-      "summary": "A grant awarded to Oxy students to fund an independent research project throughout the academic term'"
+      "summary": "A grant awarded to Oxy students to fund an independent research project throughout the academic term."
     },
     {
       "title": "Undergraduate Research Center Summer Research Program",
       "date": "2023",
       "awarder": "Occidental College, Undergraduate Research Center",
-      "summary": "Funding awarded to Oxy students to support 8-weeks of an independent research project"
+      "summary": "Funding awarded to Oxy students to support 8 weeks of an independent research project."
     }
   ],
   "languages": [
