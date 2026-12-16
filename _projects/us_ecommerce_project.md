@@ -7,6 +7,8 @@ img: assets/img/us_ecommerce_projectcard.png
 importance: 1
 category: business insights
 permalink: /projects/usecommerce/
+published: false
+
 ---
 
 Built supervised and unsupervised machine learning models in Python to predict order-level profit drivers for a US e-commerce retailer, applying feature scaling, hyperparameter tuning, and cluster analysis on real-world transaction data.
