@@ -2,10 +2,10 @@
 layout: page
 permalink: /publications/
 title: publications
-description: In-progress projects leading toward publication 
+description: Preprints and publications from my research
 nav: true
 nav_order: 5
-published: false
+published: true
 ---
 
 <!-- _pages/publications.md -->
