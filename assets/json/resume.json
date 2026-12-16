@@ -8,7 +8,7 @@
     "url": "https://alyssaplayer.github.io/",
     "summary": "Data scientist (MS Data Science, 2026) with a diverse research background in high-throughput experimental data and statistical modeling, now applying machine learning to recommender systems, NLP, and customer analytics. Seeking analytics roles in media, entertainment, and technology.",
     "location": {
-      "postalCode": "CA 90042",
+      "postalCode": "CA",
       "city": "Los Angeles",
       "countryCode": "US",
       "region": "California"
@@ -51,7 +51,7 @@
       "location": "Remote / Boston, MA",
       "studyType": "MS in Data Science",
       "startDate": "2025-09-01",
-      "endDate": "2026-12-01",
+      "endDate": "2026-12-04",
       "relevant courses": [
         "Mathematical Foundations of Data Science",
         "Programming Toolkit for Data Science",
@@ -68,7 +68,7 @@
     {
       "institution": "Occidental College",
       "location": "Eagle Rock, CA",
-      "studyType": "BA in Biology with Honors",
+      "studyType": "BA in Biology with Honors in Independent Research",
       "startDate": "2020-08-01",
       "endDate": "2024-05-01"
     }
@@ -268,7 +268,7 @@
       "reference": "Supervisor at the Björkman Lab, California Institute of Technology"
     },
     {
-      "name": "Chelsea Williams",
+      "name": "Chelsea Muñoz-Williams (MSc)",
       "icon": "fa-solid fa-user-tie",
       "email": "<a href='mailto:cmunoz@oxy.edu'>cmunoz@oxy.edu</a>",
       "reference": "Mentor and Collaborator at the Vantuna Research Group, Occidental College"
@@ -283,7 +283,8 @@
         "Music Production",
         "Hiking",
         "Skiing",
-        "Sailing"
+        "Sailing",
+        "Travel"
       ]
     }
   ]
