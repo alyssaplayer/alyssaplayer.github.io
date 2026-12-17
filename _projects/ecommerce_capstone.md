@@ -11,7 +11,7 @@ category: business insights
 **Tools:** Python, pandas, scikit-learn (regression, classification, PCA, clustering), matplotlib/seaborn
 **Context:** Boston University, MS Data Science — Integrated Capstone (DX799), Fall 2026
 
-[📓 US E-Commerce notebook](https://github.com/alyssaplayer/ecommerce-capstone/blob/main/US_ECommerce_Profit.ipynb) · [📓 Olist notebook](https://github.com/alyssaplayer/ecommerce-capstone/blob/main/Olist_Satisfaction.ipynb) · [📄 Full report (PDF)](/assets/pdf/Ecommerce_Capstone_Report.pdf)
+[📓 US E-Commerce notebook](https://github.com/alyssaplayer/BU_OMDS_APlayerRepo/blob/main/Capstone/DX799_Capstone_USRecords_FINALVERSION.ipynb) · [📓 Olist notebook](https://github.com/alyssaplayer/BU_OMDS_APlayerRepo/blob/main/Capstone/DX799_Capstone_OList_Marketing_FINALVERSION.ipynb) · [📄 Full report (PDF)](/assets/pdf/Ecommerce_Capstone_Report.pdf)
 
 ---
 
