@@ -11,7 +11,7 @@ category: media and entertainment
 **Tools:** Python, TensorFlow/Keras, Hugging Face Transformers, scikit-learn, pandas, Google Colab (T4 GPU)
 **Context:** Boston University, MS Data Science (DX703 final project), Fall 2026
 
-[📓 Notebook](https://github.com/alyssaplayer/huffpost-news-classification/blob/main/HuffPost_News_Classification.ipynb) · [📄 Technical report (PDF)](/assets/pdf/HuffPost_News_Classification_Report.pdf)
+[📓 Notebook](https://github.com/alyssaplayer/BU_OMDS_APlayerRepo/blob/main/DX703_Final_Project_Notebook_APlayer_%28Part_A%29.ipynb) · [📄 Technical report (PDF)](/assets/pdf/HuffPost_News_Classification_Report.pdf)
 
 ---
 
